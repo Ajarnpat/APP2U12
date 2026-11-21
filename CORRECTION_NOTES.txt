@@ -1,0 +1,29 @@
+AP PHYSICS 2 / UNIT 12 / MAGNETIC FIELD 3D FIXES — 19 NOV 2026
+
+WHAT WAS WRONG
+- The old 3D camera view was mirrored. Field arrows could appear clockwise when a +z conventional current or positive charge pointed towards the observer, contrary to the right-hand rule.
+- The old renderer sometimes hid field lines that were in front of the conductor, because it drew long wire segments at one average depth.
+
+WHAT WAS CORRECTED
+- The camera is now right-handed; for charge/current pointing towards the observer, positive charges and conventional current produce anticlockwise magnetic-field arrows. Negative charge or reversed motion/current reverses the field arrows.
+- Small line segments are depth sorted, so near-side field lines pass in front of a wire and far-side field lines go behind it.
+- The bar-magnet N/S labels are kept visible and the end-on indicator explicitly identifies clockwise/anticlockwise field circulation.
+- Topic 12.2 PowerPoint slides 5 and 6 use corrected simulator images. A matching corrected PDF is included.
+
+CHECKS MADE
+- Tested positive and negative charge moving in both directions, conventional current both directions, from +z and -z end-on views, and all five source modes in angled views.
+- Right-hand check: current or positive charge TOWARDS observer (dot) = ANTICLOCKWISE; AWAY (cross) = CLOCKWISE.
+- Checked HTML for browser errors and rendered corrected PowerPoint to PDF.
+
+ALREADY CORRECT
+- The existing four-page 12.2 student summary (especially page 1) has the correct magnetic-field directions; it is included in the teacher bundle unchanged for convenience.
+
+GITHUB UPDATE
+1. Unzip APP2_U12_3D_CORRECTED_GitHub_UPDATE.zip
+2. Open UPLOAD_TO_UNIT12.
+3. Upload the 12.2 folder into your existing Unit 12 directory on GitHub.
+4. Only field-shapes-3d.html needs to be replaced. No Topic 12.1 files are included.
+5. Commit, then refresh your published site with Cmd+Shift+R.
+
+IMPORTANT
+Uploading an archive file directly to GitHub does not extract it. Unzip before dragging contents to the repository.
