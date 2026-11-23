@@ -1,0 +1,26 @@
+AP Physics 2 — Unit 12.3 | Rebuilt & reviewed edition | 22 Nov 2026
+
+WHAT CHANGED
+1. Replaced the inaccurate bar-magnet and solenoid end-region graphics throughout the 12.3 learning coach, slides and summary. The replacement field paths are generated from an axisymmetric finite-loop Biot–Savart field model for a magnetized cylindrical bar and a finite solenoid, not hand-fitted closed arcs. In the end regions the curves fan outward from the N end and return towards the S end. The field crosses the interior S→N. The outer lines continue beyond the image crop; their endpoints at the crop boundary are not physical terminations.
+2. Clarified the distinction between B produced by a source current and B externally applied to a test wire.
+3. Removed informal F-vs-F_B wording from worked slide examples. The displayed formal equation graphics use correctly typeset B, F_B, mu_0 and ell.
+4. Improved mathematical subscripts in interactive quiz questions/feedback; F_B and B_net display using HTML subscript tags.
+5. Corrected a paragraph/section heading overlap in the two-page A4 student summary.
+
+REVIEW PERFORMED
+* All 25 slide pages rendered to images and visually reviewed as a montage; slides 4 and 12 inspected individually.
+* Both summary pages rendered and inspected.
+* Checked geometry/directions in diagrams: field around a long wire (anticlockwise for I towards viewer); current loop (anticlockwise I -> B towards viewer); magnetic force direction (I right, B up -> F towards viewer); bar magnet / solenoid N→S outside, S→N inside.
+* Checked key numeric examples independently: 40 microtesla, 12 A, 0.12 N, 1.7 mN, 0.40 T, 3.2 x 10^-5 T, 3.84 x 10^-5 N.
+* Verified 35 QD/reveal pairs, 24 MCQs with one correct option and 3 distinct distractors each, HTML link targets, JS syntax, and PDF page counts (25 and 2).
+* Scope checked against College Board AP Physics 2 Topic 12.3 and AP Physics 2 equation reference sheet. Official source-field and wire-force equations are distinguished from algebraic/combined applications.
+
+LIMITATION
+Live web-browser interaction tests were attempted, but Chromium navigation was blocked by the runtime policy. Interactive behaviour has therefore been statically checked (including JS syntax, vector equations, and event wiring), but not fully exercised in a browser in this build. Please test quiz selection/reveals and the three explorer modes in Chrome before assigning to students. This pack leaves Topics 12.1 and 12.2 unchanged.
+
+FILES
+index.html — 12.3 learning coach
+figures/ — mathematical field diagrams and equation images
+12.3_Lesson_Slides.pptx — 25-slide editable PowerPoint
+12.3_Lesson_Slides.pdf — matching slide PDF
+12.3_Two_Page_Summary.pdf — illustrated 2-page A4 handout
